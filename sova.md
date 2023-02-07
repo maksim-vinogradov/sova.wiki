@@ -1,5 +1,5 @@
 The purpose of this project is to help scheduling the theater.
 Main features:
-* collection of actors' abilities;
+* collection of actors abilities;
 * storage of play members;
-* issuing tips for compiling a poster and rehearsal schedule.
+* generating tips for compiling a poster and rehearsal schedule.
